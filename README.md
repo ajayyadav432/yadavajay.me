@@ -1,71 +1,68 @@
 # Ajay Yadav - Personal Portfolio
 
-A modern, responsive portfolio website showcasing my skills and journey as a computer science student with a focus on Web3 and blockchain development.
+Source of [yadavajay.me](https://yadavajay.me): a single-page, dark "code editor" themed portfolio built with plain HTML, CSS and JavaScript.
+
+**Founder @Crispr · Full-Stack & AI Product Engineer · B.Tech CSE @ SKIT Jaipur (2024 – 2028)**
 
 ## 🌟 Features
 
-- **Responsive Design**: Optimized for all devices (desktop, tablet, mobile)
-- **Modern UI/UX**: Clean, professional interface with smooth animations
-- **Interactive Elements**: Animated backgrounds, hover effects, and smooth scrolling
-- **Web3 Focused**: Showcases blockchain and decentralized application projects
-- **Performance Optimized**: Fast loading times and efficient code structure
-
-## 🚀 Live Demo
-
-Visit my portfolio: [yadavajay.me](https://yadavajay.me)
+- **Responsive Design**: Optimized for desktop, tablet and mobile
+- **Interactive Elements**: Matrix-rain background, floating shapes, typing animation, smooth scrolling
+- **Clickable Project Cards**: Each card opens its live app or repository
+- **Contact Form**: Opens your email client with a pre-filled inquiry
+- **Performance Optimized**: Heavy animations are disabled on mobile
 
 ## 🛠️ Technologies Used
 
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Icons**: Font Awesome 6.4.0
-- **Fonts**: Google Fonts (Fira Code, Space Grotesk)
-- **Animations**: CSS3 keyframes and transitions
-- **Design**: Responsive grid layouts with CSS Grid and Flexbox
+- **Icons**: Font Awesome 6.4.0, Devicon 2.15.1
+- **Fonts**: Google Fonts (Fira Code, Inter)
+- **Hosting**: Vercel
 
 ## 📂 Project Structure
 
 ```
 yadavajay.me/
-├── index.html          # Main portfolio file
+├── index.html         # The whole site (markup, styles, scripts)
+├── error.html         # 404 page
 ├── my.jpg             # Profile image
-├── floor.jpg          # Background image
+├── floor.jpg          # Project card image
 ├── favicon.ico        # Site favicon
-├── robots.txt         # SEO optimization
-├── CNAME             # Domain configuration
-└── README.md         # Project documentation
+├── robots.txt         # SEO
+├── CNAME              # Custom domain
+└── README.md
 ```
 
 ## 🎨 Sections
 
-1. **Hero Section**: Introduction with animated background effects
-2. **About**: Personal introduction and background
-3. **Skills**: Programming languages, core skills, and hobbies
-4. **Experience**: Educational background and achievements
-5. **Projects**: Web3 and blockchain focused development projects
-6. **Contact**: Social media links and contact information
+1. **Hero**: Introduction
+2. **About**: Background and contact links
+3. **Skills**: Languages, web & backend, AI & mobile
+4. **Projects**: Featured work
+5. **Experience & Education**: Crispr, Solar Mitra, Break Time, SKIT Jaipur
+6. **Achievements**: Hackathons, certifications, open source
+7. **Contact**
 
 ## 💼 Featured Projects
 
-- **Personal Portfolio**: This responsive website built with modern web technologies
-- **DecentraVote**: Web3-based decentralized voting system (In Development)
-- **ChainFundMe**: Blockchain-powered crowdfunding platform (In Development)
+| Project | What it is | Links |
+|---|---|---|
+| 🏆 **SatarkAI** | Offline phishing, scam message and malicious URL detection. **Winner, IEEE-IGNITE Hackathon 2026** | [Live](https://satarkai-six.vercel.app) · [Code](https://github.com/ajayyadav432/SatarkAI) |
+| **Crispr AI** | Private AI assistant for Android that runs open models on-device | [Website](https://crispr-ai-six.vercel.app) · [Code](https://github.com/ajayyadav432/crispr-ai) |
+| **OMNI Ads** | Proactive agentic AI for Meta Ads. IEEE YESIST12 2026 Grand Finale | [Code](https://github.com/ajayyadav432/OmniAd) |
+| **SentinelAPI** | Zero-trust API vulnerability scanner (OWASP API Top 10, Gemini 2.0). AmiHacks 2026 | [Code](https://github.com/ajayyadav432/SentinelAPI) |
+| **IBVAP** | Border video analytics platform (SIH26187) | [Code](https://github.com/ajayyadav432/IBVAP) |
+| **Offroad Segmentation** | Semantic segmentation for off-road UGVs. IIT Delhi Devcation, Duality AI track | [Code](https://github.com/ajayyadav432/Offroad-Segmentation-IIT-Delhi) |
+| **KrishiClinic AI** | Crop disease detection and outbreak radar. MUJ Hackathon | [Code](https://github.com/ajayyadav432/krishiclinic-ai) |
+| **NexusHire** | AI recruitment and talent matching. AryaHacks 2026 | [Code](https://github.com/ajayyadav432/NexusHire) |
+| **Sangam** | ZK-private on-chain dating dApp on HeLa. HackJKLU v5.0 | [Live](https://chain-date.vercel.app) · [Code](https://github.com/ajayyadav432/Sangam-Privacy-First-Onchain-Dating-on-Hela-Network) |
+| **Solarmitra ERP** | ERP & CRM with Admin and Technician portals, built at Solar Mitra | [Live](https://solarmitra-erp.vercel.app) · [Code](https://github.com/ajayyadav432/SolarmitraErp) |
 
-## 🎯 Skills Highlighted
+## 🔧 Run locally
 
-**Programming Languages**: Python, JavaScript, Java, C++, Solidity
-**Core Skills**: Web Development, Blockchain Development, Smart Contracts, Problem Solving, Database Management
-**Interests**: Web3 Technology, Cryptocurrency, Gaming, Open Source, Technology Innovation
-
-## 📱 Responsive Design
-
-The portfolio is fully responsive with breakpoints for:
-- Desktop (1200px+)
-- Tablet (768px - 1199px)
-- Mobile (below 768px)
-
-## 🔧 Development
-
-Built with semantic HTML5, modern CSS3 features, and vanilla JavaScript for optimal performance and compatibility.
+```bash
+python3 -m http.server 8080   # then open http://localhost:8080
+```
 
 ## 📄 License
 
@@ -73,11 +70,8 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 🤝 Connect With Me
 
+- **Portfolio**: [yadavajay.me](https://yadavajay.me)
 - **GitHub**: [@ajayyadav432](https://github.com/ajayyadav432)
-- **LinkedIn**: [Ajay Yadav](https://linkedin.com/in/ajayyadav432)
-- **Twitter**: [@ajayyadav432](https://twitter.com/ajayyadav432)
-- **Email**: [ajayyadav432@gmail.com](mailto:ajayyadav432@gmail.com)
-
----
-
-⭐ If you find this portfolio inspiring, feel free to star the repository!
+- **LinkedIn**: [ajayyadav432](https://www.linkedin.com/in/ajayyadav432)
+- **X / Twitter**: [@AjayYad52439701](https://twitter.com/AjayYad52439701)
+- **Email**: [thisisajayyadav432@gmail.com](mailto:thisisajayyadav432@gmail.com)
