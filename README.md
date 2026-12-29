@@ -24,11 +24,12 @@ Source of [yadavajay.me](https://yadavajay.me): a single-page, dark "code editor
 ```
 yadavajay.me/
 ├── index.html         # The whole site (markup, styles, scripts)
-├── error.html         # 404 page
+├── 404.html           # 404 page
 ├── my.jpg             # Profile image
-├── floor.jpg          # Project card image
+├── images/            # Project screenshots
 ├── favicon.ico        # Site favicon
 ├── robots.txt         # SEO
+├── sitemap.xml        # SEO
 ├── CNAME              # Custom domain
 └── README.md
 ```
@@ -48,7 +49,8 @@ yadavajay.me/
 | Project | What it is | Links |
 |---|---|---|
 | 🏆 **SatarkAI** | Offline phishing, scam message and malicious URL detection. **Winner, IEEE-IGNITE Hackathon 2026** | [Live](https://satarkai-six.vercel.app) · [Code](https://github.com/ajayyadav432/SatarkAI) |
-| **Crispr AI** | Private AI assistant for Android that runs open models on-device | [Website](https://crispr-ai-six.vercel.app) · [Code](https://github.com/ajayyadav432/crispr-ai) |
+| **SatarkPay** | Scores a UPI payment for fraud before the money moves, with reasons in six languages (simulated data). SPHINX'26, MNIT Jaipur | [Live](https://satarkpay.vercel.app) · [Code](https://github.com/ajayyadav432/SatarkPay) |
+| **Crispr AI** | Private AI assistant for Android that runs open models on-device | [Website](https://crispr-ai-six.vercel.app) |
 | **OMNI Ads** | Proactive agentic AI for Meta Ads. IEEE YESIST12 2026 Grand Finale | [Code](https://github.com/ajayyadav432/OmniAd) |
 | **SentinelAPI** | Zero-trust API vulnerability scanner (OWASP API Top 10, Gemini 2.0). AmiHacks 2026 | [Code](https://github.com/ajayyadav432/SentinelAPI) |
 | **IBVAP** | Border video analytics platform (SIH26187) | [Code](https://github.com/ajayyadav432/IBVAP) |
@@ -57,6 +59,7 @@ yadavajay.me/
 | **NexusHire** | AI recruitment and talent matching. AryaHacks 2026 | [Code](https://github.com/ajayyadav432/NexusHire) |
 | **Sangam** | ZK-private on-chain dating dApp on HeLa. HackJKLU v5.0 | [Live](https://chain-date.vercel.app) · [Code](https://github.com/ajayyadav432/Sangam-Privacy-First-Onchain-Dating-on-Hela-Network) |
 | **Solarmitra ERP** | ERP & CRM with Admin and Technician portals, built at Solar Mitra | [Live](https://solarmitra-erp.vercel.app) · [Code](https://github.com/ajayyadav432/SolarmitraErp) |
+| **Iron Warrior's Gym** | Website for a strength-training gym near SKIT, Jaipur | [Live](https://iron-warrior-gym-seven.vercel.app) · [Code](https://github.com/ajayyadav432/iron-warrior-gym) |
 
 ## 🔧 Run locally
 
